@@ -1,1 +1,2 @@
-The **Element** is a fundamental component of the **FHIR Schema**, allowing for the definition of various data types, including **primitive types**, **complex types** and **Resources**.
+The **Element** is a fundamental component of the **FHIR Schema**, allowing for the definition of various **FHIR** data types, including _primitive types_, _complex types_ and _Resources_.
+
