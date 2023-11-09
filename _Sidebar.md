@@ -1,3 +1,15 @@
-# My menu
-* [Home](https://github.com/myproject/wiki/Home)
-* [Object](https://github.com/fhir-schema/fhir-schema/wiki/Object-elements)
+# FHIR Schema
+* [Introduction](https://github.com/fhir-schema/fhir-schema/wiki)
+* [Elements](https://github.com/fhir-schema/fhir-schema/wiki)
+  * [Element type](https://github.com/fhir-schema/fhir-schema/wiki/Primitive-types)
+  * [Multi-type element](https://github.com/fhir-schema/fhir-schema/wiki/Choice-elements)
+  * [Fixed value](https://github.com/fhir-schema/fhir-schema/wiki/Constants)
+* [Objects](https://github.com/fhir-schema/fhir-schema/wiki/Object-elements)
+  * [Nested elements](https://github.com/fhir-schema/fhir-schema/wiki)
+  * [Recursive elements](https://github.com/fhir-schema/fhir-schema/wiki/Recursive-elements)
+  * [Required elements](https://github.com/fhir-schema/fhir-schema/wiki/Required-elements)
+  * [Excluded elements](https://github.com/fhir-schema/fhir-schema/wiki/Excluded-keys)
+  * [References](https://github.com/fhir-schema/fhir-schema/wiki/References)
+* [Arrays](https://github.com/fhir-schema/fhir-schema/wiki/Arrays)
+* [Constraints](https://github.com/fhir-schema/fhir-schema/wiki/Constraints)
+* [Terminology bindings](https://github.com/fhir-schema/fhir-schema/wiki/Terminology-bindings)
