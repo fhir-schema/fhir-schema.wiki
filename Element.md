@@ -7,7 +7,7 @@ The **Element** is a fundamental component of the **FHIR Schema**, allowing for 
 - complex types _(Address, HumanName, etc.)_
 - resources _(Patient, Encounter, Practitioner, etc.)_
 
-#### Example
+**Example:**
 
 ``` yaml
 type: Patient
@@ -20,7 +20,7 @@ type: Patient
 
 The **Element** can describe nested elements.
 
-#### Example
+**Example:**
 
 ``` yaml
 type: Patient
@@ -42,7 +42,7 @@ An element can restrict the cardinality of an element within the limits of the b
 
 The `required` key describes the elements that are mandatory.
 
-#### Example
+**Example:**
 
 ``` yaml
 type: Patient
@@ -57,7 +57,7 @@ elements:
 
 To exclude element, use the `excluded` key to list the elements that should be omitted.
 
-#### Example
+**Example:**
 ``` yaml
 type: Patient
 excluded: [name, generalPractitioner]
@@ -70,7 +70,7 @@ elements:
 ### Array cardinality
 You can set minimal and maximal amount of elements in the array using `min` and `max` keywords.
 
-#### Example
+**Example:**
 ``` yaml
 type: Patient
 elements:
