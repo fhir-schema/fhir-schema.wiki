@@ -1,1 +1,1 @@
-1
+The **Element** is a fundamental component of the **FHIR Schema**, allowing for the definition of **FHIR** data types.
