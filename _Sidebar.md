@@ -1,6 +1,6 @@
 # FHIR Schema
 * [Introduction](https://github.com/fhir-schema/fhir-schema/wiki)
-* [Elements](https://github.com/fhir-schema/fhir-schema/wiki)
+* [Elements](https://github.com/fhir-schema/fhir-schema/wiki/Elements)
   * [Element type](https://github.com/fhir-schema/fhir-schema/wiki/Primitive-types)
   * [Multi-type element](https://github.com/fhir-schema/fhir-schema/wiki/Choice-elements)
   * [Fixed value](https://github.com/fhir-schema/fhir-schema/wiki/Constants)
