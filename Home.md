@@ -49,7 +49,7 @@ Use the `required` keyword to define elements that must be present in the data.
  :elements {"gender" {:type "code"}
             "name"   {:type "HumanName"}}
 ```
-> The `Patient` element requires the `gender` and `identifier` elements.
+> The `Patient` element requires the `gender` and `identifier` fields.
 
 ### Excluded elements
 
@@ -67,7 +67,7 @@ Use the `excluded` keyword to define elements that must not be present in the da
 > The `Patient` element has the `gender` and `identifier` elements excluded.
 
 ### Array cardinality
-You can set minimal and maximal amount of elements in the array using `min` and `max` keywords.
+Use the `min` and `max` keywords to set the allowed number of elements.
 
 **Example:**
 
@@ -76,4 +76,4 @@ You can set minimal and maximal amount of elements in the array using `min` and 
  :elements {"gender" {:type "code"}
             "name"   {:type "HumanName" :min 2 :max 3}}
 ```
-> The `Patient` element must contain 2 to 3 names. 
+> The `Patient` resource must contain 2 to 3 names. 
