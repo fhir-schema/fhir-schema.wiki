@@ -32,7 +32,7 @@ elements:
 
 ## Element cardinality
 
-An element can restrict the cardinality of an element within the limits of the base type, with the following restrictions.
+An element can restrict the cardinality of an element within the limits of the base type, with the following restrictions:
 
 - A required element cannot become optional (`1..1` cannot change to `0..1`)
 - A scalar element cannot become an array (`0..1` cannot change to `0..*`)
@@ -40,7 +40,7 @@ An element can restrict the cardinality of an element within the limits of the b
 
 ### Required elements
 
-The `required` key describes the elements that are mandatory.
+Use the `required` keyword to define an **Element** that must be present in the data.
 
 **Example:**
 
