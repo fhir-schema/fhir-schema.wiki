@@ -6,3 +6,6 @@
     * [Required elements](https://github.com/fhir-schema/fhir-schema/wiki/Element#required-elements)
     * [Excluded elements](https://github.com/fhir-schema/fhir-schema/wiki/Element#excluded-elements)
     * [Array cardinality](https://github.com/fhir-schema/fhir-schema/wiki/Element#array-cardinality)
+  * [Constant values](https://github.com/fhir-schema/fhir-schema/wiki#constant-values)
+    * [Fixed value](https://github.com/fhir-schema/fhir-schema/wiki#fixed-value)
+    * [Pattern value](https://github.com/fhir-schema/fhir-schema/wiki#pattern-value)
