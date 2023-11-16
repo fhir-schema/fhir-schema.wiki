@@ -30,7 +30,9 @@ The **Element** can describe nested elements.
 
 ## Element cardinality
 
-An element can restrict the cardinality of an element within the limits of the base type, with the following restrictions:
+Cardinality rules limit the number of times an element can be repeated. Each element inherits its cardinality from the parent type.
+
+The cardinality restriction of the parent type has the following limitations:
 
 - A required element cannot become optional (`1..1` cannot change to `0..1`)
 - A scalar element cannot become an array (`0..1` cannot change to `0..*`)
