@@ -77,3 +77,31 @@ Use the `min` and `max` keywords to set the allowed number of elements.
             "name"   {:type "HumanName" :min 2 :max 3}}
 ```
 > The `Patient` resource must contain 2 to 3 names. 
+
+## Constant values
+
+### Fixed value
+Use the `fixed` keyword to specify a value that must exactly match the value of this element in the data, if present. 
+
+**Example:**
+
+``` edn
+{:type "Patient"
+ :elements {"gender" {:type "code" :fixed "male"}
+            "name"   {:type "HumanName" :fixed {"family" "John"}}
+```
+> The `Patient` element has a fixed `gender` set to "male" and a `name` defined as an object with only one field, `family`, having the value "John".
+
+### Pattern value
+
+Use the `pattern` keyword to specify a value that each occurrence of the element in the instance shall follow - that is.
+
+**Example:**
+
+``` edn
+{:type "Patient"
+ :elements {"gender" {:type "code" :pattern "male"}
+            "name"   {:type "HumanName" :pattern {"family" "John"}}
+```
+
+> The `Patient` element has a fixed `gender` set to "male" and a `name` defined as an object that must contain the field `family` with the value "John".
