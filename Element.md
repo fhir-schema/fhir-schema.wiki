@@ -40,7 +40,7 @@ An element can restrict the cardinality of an element within the limits of the b
 
 ### Required elements
 
-Use the `required` keyword to define an **Element** that must be present in the data.
+Use the `required` keyword to define elements that must be present in the data.
 
 **Example:**
 
@@ -55,7 +55,7 @@ elements:
 
 ### Excluded elements
 
-To exclude element, use the `excluded` key to list the elements that should be omitted.
+Use the `excluded` keyword to define elements that must not be present in the data.
 
 **Example:**
 ``` yaml
