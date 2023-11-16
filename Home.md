@@ -94,7 +94,7 @@ Use the `fixed` keyword to specify a value that must exactly match the value of 
 
 ### Pattern value
 
-Use the `pattern` keyword to specify a value that each occurrence of the element in the instance shall follow - that is.
+Use the `pattern` keyword to specify a value that each occurrence of the element in the data shall follow - that is.
 
 **Example:**
 
