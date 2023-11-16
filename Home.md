@@ -101,7 +101,7 @@ Use the `pattern` keyword to specify a value that each occurrence of the element
 ``` edn
 {:type "Patient"
  :elements {"gender" {:type "code" :pattern "male"}
-            "name"   {:type "HumanName" :pattern {"family" "John"}}
+            "name"   {:type "HumanName" :pattern {"use" "usual"}}
 ```
 
-> The `Patient` element has a fixed `gender` set to "male" and a `name` defined as an object that must contain the field `family` with the value "John".
+> The `Patient` element has a fixed `gender` set to "male" and a `name` that must contain the field `use` with the value "usual".
