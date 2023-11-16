@@ -1,4 +1,4 @@
-# FHIR Schema
+# ![FHIR Schema Logo](https://build.fhir.org/assets/ico/apple-touch-icon-57-precomposed.png)FHIR Schema
 * [Introduction](https://github.com/fhir-schema/fhir-schema/wiki/Home)
 * [Element](https://github.com/fhir-schema/fhir-schema/wiki/Element)
   * [Nested elements](https://github.com/fhir-schema/fhir-schema/wiki/Element#nested-elements)
