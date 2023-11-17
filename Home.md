@@ -90,7 +90,7 @@ Use the `fixed` keyword to specify a value that must exactly match the value of 
  :elements {"gender" {:type "code" :fixed "male"}
             "name"   {:type "HumanName" :fixed {"family" "John"}}
 ```
-> The `Patient` element has a fixed `gender` set to "male" and a `name` defined as an object with only one field, `family`, having the value "John".
+> A fixed value of `gender` equal to "male" and a `name` that must contain only one field, `family`, equal to "John".
 
 ### Pattern value
 
@@ -104,4 +104,4 @@ Use the `pattern` keyword to specify a value that each occurrence of the element
             "name"   {:type "HumanName" :pattern {"use" "usual"}}
 ```
 
-> The `Patient` element has a fixed `gender` set to "male" and a `name` that must contain the field `use` with the value "usual".
+>  A fixed value of `gender` equal to "male" and a `name` that must contain a `use` field equal to "usual".
