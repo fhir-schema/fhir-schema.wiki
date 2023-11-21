@@ -9,3 +9,4 @@
   * [Constant values](https://github.com/fhir-schema/fhir-schema/wiki#constant-values)
     * [Fixed value](https://github.com/fhir-schema/fhir-schema/wiki#fixed-value)
     * [Pattern value](https://github.com/fhir-schema/fhir-schema/wiki#pattern-value)
+  * [Coded values](https://github.com/fhir-schema/fhir-schema/wiki#coded-values)
