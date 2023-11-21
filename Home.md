@@ -78,9 +78,9 @@ Use the `min` and `max` keywords to set the allowed number of elements.
 ```
 > The `Patient` resource must contain 2 to 3 names. 
 
-## Constant values
+## Constant value
 
-### Fixed value
+### Fixed values
 Use the `fixed` keyword to specify a value that must exactly match the value of this element in the data, if present. 
 
 **Example:**
@@ -105,3 +105,24 @@ Use the `pattern` keyword to specify a value that each occurrence of the element
 ```
 
 >  A fixed value of `gender` equal to "male" and a `name` that must contain a `use` field equal to "usual".
+
+## Coded values
+
+To define an element with a fixed set of coded values, use the `binding` keyword. Specify the value set (`valueSet`) and the degree of conformance (`strength`).
+
+This keyword can be specified on types such as:
+- code
+- Coding
+- CodeableConcept
+
+**Example:**
+
+``` edn
+{:type "Patient"
+ :elements {"gender" {:binding {:valueSet "http://hl7.org/fhir/ValueSet/administrative-gender"
+                                :strength "required"}}
+```
+> The patient's `gender` must necessarily correspond to a value from the `administrative-gender` value set.
+
+
+
