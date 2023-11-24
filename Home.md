@@ -127,17 +127,32 @@ This keyword can be specified on types such as:
 
 ## Choice elements 
 
-The elements have a choice of more than one datatype for their content.
+The elements can have a choice of more than one datatype for their content.
 
-### Allowed datatypes
+### Restrict datatypes
 
-To restrict the allowed data types, it is necessary to describe an element that enumerates the allowed fields.
+To limit the permissible data types, you need to define an element that lists the acceptable types.
 
 ``` edn
 {:type "Patient"
  :elements {"deceased" {:choices ["deceasedBoolean"]}
 ```
-> Choice element with the name `deceased` limited to one type `boolean`
+
+> A choice element named `deceased` is limited to a single type `boolean`
+
+
+### Type describing
+
+To describe a particular type for a choice element, you should declare an element and indicate its connection to the choice element.
+
+
+``` edn
+{:type "Patient"
+ :elements {"deceased"        {:choices ["deceasedBoolean"]
+            "deceasedBoolean" {:choiceOf "deceased" :fixed false}}
+```
+
+> A choice element named `deceased` is limited to a single type `boolean` with a fixed value of `false`.
 
 
 ## Recursive elements (FHIR elementReference)
