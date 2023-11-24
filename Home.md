@@ -184,9 +184,43 @@ You can define such schemas using the elementReference property, which involves 
     {:elementReference
      ["hl7.fhir.uv.sdc#3.0.0/sdc-questionnaire" :elements "item"]}}}}}
 ```
-> Here is an example of a SDC Questionnaire profile expressed in the FHIR Schema
+> Here is an example of a SDC Questionnaire profile segment expressed in the FHIR Schema
 
 ## Constraints
+
+Profile authors can define various data constraints using the FHIRPath language. Constraints definition in FHIR Schema are quite similar to FHIR StructureDefinition. To specify constraints, begin with a `constraints` declaration. `Constraints` is a map where the key is the ID of your constraint, which can be used to selectively disable certain constraints during validation. The value is the definition of the constraint, which includes the following properties:
+
+### Severity
+- error
+- warning
+
+A constraint marked as `error` that fails, will result in a validation error.
+
+### Human
+
+This is a textual description of your constraint. While not mandatory, it is typically beneficial to include at least a brief explanation of your constraint.
+
+### Expression
+
+This is the FHIRPath expression.
+
+```edn
+{:elements
+ {"contact"
+  {:constraints
+   {"pat-1"
+    {:human
+     "SHALL at least contain a contact's details or a reference to an organization",
+     :severity "error",
+     :expression
+     "name.exists() or telecom.exists() or address.exists() or organization.exists()"}}}}}
+```
+
+> Above is an example of a constraint defined on the base `hl7.fhir.r4.core Patient` resource, expressed in the FHIR Schema.
+
+>[!IMPORTANT]
+> The FHIRPath `%context` variable is initialized based on where the constraint is defined. If it's at the root of the FHIR Schema, `%context` will be the entire resource. However, in the example provided, an invariant defined on `Patient.contact` will behave differently; `%context` will be initialized with the value of `Patient.contact[i]`.
+
 
 ## Resource references
 
@@ -211,6 +245,8 @@ To restrict the permissible target resources, the keyword `refers` can be used.
 ```
 
 > The element `generalPractitioner` is a `Reference` type that exclusively refers to the `us-core-practitioner`  profile.
+
+## References
 
 ## Slicing
 
