@@ -188,7 +188,29 @@ You can define such schemas using the elementReference property, which involves 
 
 ## Constraints
 
-## References
+## Resource references
+
+Elements can act as references to specific resources or profiles.
+
+### Target type restriction
+
+To restrict the permissible target resources, the keyword `refers` can be used.
+
+**Example**
+``` edn
+{:type "Patient"
+ :elements {"generalPractitioner" {:refers ["Practitioner"]}
+```
+
+> The element `generalPractitioner` is a `Reference` type that exclusively refers to the `Practitioner`  resource.
+
+**Example**
+``` edn
+{:type "Patient"
+ :elements {"generalPractitioner" {:refers ["hl7.fhir.us.core#5.0.1/us-core-practitioner"]}
+```
+
+> The element `generalPractitioner` is a `Reference` type that exclusively refers to the `us-core-practitioner`  profile.
 
 ## Slicing
 
