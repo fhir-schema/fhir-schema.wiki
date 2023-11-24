@@ -155,7 +155,7 @@ To describe a particular type for a choice element, you should declare an elemen
 > A choice element named `deceased` is limited to a single type `boolean` with a fixed value of `false`.
 
 
-## Recursive elements (FHIR elementReference)
+## Recursive elements
 
 Within the FHIR StructureDefinition resource, you can define recursive elements. A recursive element is one that contains a property with the same element definition, allowing for indefinite nesting of these elements. Examples of recursive elements include CodeSystem.concept.concept, Questionnaire.item.item, and QuestionnaireResponse.item.item.
 
@@ -185,8 +185,4 @@ You can define such schemas using the elementReference property, which involves 
      ["hl7.fhir.uv.sdc#3.0.0/sdc-questionnaire" :elements "item"]}}}}}
 ```
 > Here is an example of a SDC Questionnaire profile expressed in the FHIR Schema
-
-
-
-
 
