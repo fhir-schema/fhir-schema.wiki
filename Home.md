@@ -186,3 +186,10 @@ You can define such schemas using the elementReference property, which involves 
 ```
 > Here is an example of a SDC Questionnaire profile expressed in the FHIR Schema
 
+## Constraints
+
+## References
+
+## Slicing
+
+## Extensions
