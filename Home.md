@@ -246,8 +246,32 @@ To restrict the permissible target resources, the keyword `refers` can be used.
 
 > The element `generalPractitioner` is a `Reference` type that exclusively refers to the `us-core-practitioner`  profile.
 
-## References
+## Extensions
+
+To describe an FHIR extension, the key `extensions` is used. This key specifies the URL of the extension as a discriminating value and `elements` to describe the structure.
+
+**Example**
+``` edn
+{:type "Patient"
+ :extensions {"sex" {:url "http://hl7.org/fhir/us/core/StructureDefinition/us-core-sex"
+                     :min 0
+                     :max 1
+                     :elements {"value"     {:choices ["valueCode"]}
+                                "valueCode" {:binding {:valueSet "http://hl7.org/fhir/us/core/ValueSet/birthsex"
+                                                       :stength  "required"}}}}}}
+```
+
+Nested extensions can also be described.
+
+**Example**
+
+``` edn
+{:type "Patient"
+ :extensions {"race" {:url "http://hl7.org/fhir/us/core/StructureDefinition/us-core-race"
+                      :min 0
+                      :extensions {"text" {:url "text"
+                                           :elements {"value" {:choices ["valueString"]}}}}}}}
+```
 
 ## Slicing
 
-## Extensions
