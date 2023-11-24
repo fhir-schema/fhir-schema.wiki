@@ -125,4 +125,19 @@ This keyword can be specified on types such as:
 > The patient's `gender` must necessarily correspond to a value from the `administrative-gender` value set.
 
 
+## Choice elements 
+
+The elements have a choice of more than one datatype for their content.
+
+### Allowed datatypes
+
+To restrict the allowed data types, it is necessary to describe an element that enumerates the allowed fields.
+
+``` edn
+{:type "Patient"
+ :elements {"deceased" {:choices ["deceasedBoolean"]}
+```
+> Choice element with the name `deceased` limited to one type `boolean`
+
+
 
