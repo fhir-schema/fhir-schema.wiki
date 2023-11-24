@@ -10,3 +10,4 @@
     * [Fixed value](https://github.com/fhir-schema/fhir-schema/wiki#fixed-value)
     * [Pattern value](https://github.com/fhir-schema/fhir-schema/wiki#pattern-value)
   * [Coded values](https://github.com/fhir-schema/fhir-schema/wiki#coded-values)
+  * [Choice element][https://github.com/fhir-schema/fhir-schema/wiki#choice-element]
