@@ -140,4 +140,38 @@ To restrict the allowed data types, it is necessary to describe an element that 
 > Choice element with the name `deceased` limited to one type `boolean`
 
 
+## Recursive elements (FHIR elementReference)
+
+Within the FHIR StructureDefinition resource, you can define recursive elements. A recursive element is one that contains a property with the same element definition, allowing for indefinite nesting of these elements. Examples of recursive elements include CodeSystem.concept.concept, Questionnaire.item.item, and QuestionnaireResponse.item.item.
+
+You can define such schemas using the elementReference property, which involves referencing a part of the schema by providing the path to that element.
+
+``` edn
+{:elements
+ {"concept"
+  {:array true,
+   :elements
+   {"concept"
+    {:array true,
+     :elementReference
+     ["hl7.fhir.r4.core#4.0.1/CodeSystem" :elements "concept"]}}}}}
+```
+> Here is an example of a CodeSystem resource segment expressed in the FHIR Schema:
+
+>[!IMPORTANT]
+>When defining constraints for a recursive part of a resource in your profile, the element reference path must start with the fully qualified name (FQN) of the profile you are writing. If not, the nested elements will be validated against the base schema.
+
+``` edn
+{:elements
+ {"item"
+  {:elements
+   {"item"
+    {:elementReference
+     ["hl7.fhir.uv.sdc#3.0.0/sdc-questionnaire" :elements "item"]}}}}}
+```
+> Here is an example of a SDC Questionnaire profile expressed in the FHIR Schema
+
+
+
+
 
