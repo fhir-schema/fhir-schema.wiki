@@ -340,7 +340,7 @@ slicing:
 #### Profile
 This matcher type allows for the specification of a reference to a profile that will be validated against data elements, if validation returns no errors - array element will be matched in slice 
 
-```
+``` yaml
 slicing:
   slices:
     <your-slice-name>:
@@ -349,7 +349,7 @@ slicing:
         value: http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient
 ```
 
-```
+``` yaml
 slicing:
   slices:
     <your-slice-name>:
