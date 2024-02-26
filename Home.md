@@ -275,9 +275,9 @@ Nested extensions can also be described.
 
 ## Slicing
 
-Slicing is a crucial feature for constraining StructureDefinitions and FHIR Schemas. It enables the division of elements that may appear multiple times ('max' > 1 or 'array': true) into sub-arrays. Each sub-array has specific constraints on its elements, providing unique interpretations. The technique of slicing is particularly useful for segregating an array into sub-arrays where each contains a single element, thus facilitating precise constraints on individual elements within the array.
+Slicing is a crucial feature for constraining arrays in FHIR Schemas. It enables the division of arrays to sub-arrays, each sub-array has specific constraints on its elements. Slicing is particularly useful for dividing an array into sub-arrays where each contains a single element, thus facilitating precise constraints on individual elements within the array.
 
-The process of slicing begins with the slicing keyword:
+Slicing begins with the `slicing` keyword:
 
 ```yaml
 elements:
@@ -286,13 +286,13 @@ elements:
       ...
 ```
 
-Within the slicing declaration, various constraints related to the slicing process, such as order awareness and the determination of slices as open or closed, are established.
+Within the slicing declaration, various constraints related to the slicing process, such as order awareness and the determination of slicing as open or closed, are defined.
 
 ### Defining Slices
 
 To identify the elements that will form a specific sub-array (referred to as a **slice**), it is necessary to define a matcher. This is accomplished using the `match` keyword. There are several types of matchers, each serving different purposes:
 
-#### Value (Pattern)
+#### Value (a.k.a Pattern)
 
 This matcher type allows for the specification of a pattern that will be compared against each element in the source array. The comparison is based on partial equality; that is, for an element to match, it must possess all the properties and values outlined in the pattern but can also include additional properties.
 
@@ -310,7 +310,7 @@ system: http://hl7.org/fhir/sid/us-npi
 value: 1346336807
 ```
 
-To establish a slice utilizing this match type, the schema would look like this:
+To define a slice utilizing this match type, the schema would look like this:
 
 ```yaml
 slicing:
@@ -321,5 +321,9 @@ slicing:
         value:
           system: http://hl7.org/fhir/sid/us-npi
 ```
+
+#### Binding
+
+
 
 🚧 🏗️ 🚧 Work in progress
