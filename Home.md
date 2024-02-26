@@ -292,7 +292,7 @@ Within the slicing declaration, various constraints related to the slicing proce
 
 To identify the elements that will form a specific sub-array (referred to as a **slice**), it is necessary to define a matcher. This is accomplished using the `match` keyword. There are several types of matchers, each serving different purposes:
 
-#### Value (a.k.a Pattern)
+#### Pattern
 
 This matcher type allows for the specification of a pattern that will be compared against each element in the source array. The comparison is based on partial equality; that is, for an element to match, it must possess all the properties and values outlined in the pattern but can also include additional properties.
 
@@ -317,13 +317,44 @@ slicing:
   slices:
     <your-slice-name>:
       match:
-        type: value
+        type: pattern
         value:
           system: http://hl7.org/fhir/sid/us-npi
 ```
 
 #### Binding
 
+This matcher type allows for the specification of a terminology binding that will be checked against each element in the source array, that is, element will be matched in slice if it passes terminology binding check. The array this slicing defined in must be one of the following type: `code`, `Coding`, `CodeableConcept`.
 
+``` yaml
+slicing:
+  slices:
+    <your-slice-name>:
+      match:
+        type: binding
+        value:
+          strength: required
+          valueSet: http://some-valueset-url.com
+```
 
-🚧 🏗️ 🚧 Work in progress
+#### Profile
+This matcher type allows for the specification of a reference to a profile that will be validated against data elements, if validation returns no errors - array element will be matched in slice 
+
+```
+slicing:
+  slices:
+    <your-slice-name>:
+      match:
+        type: profile
+        value: http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient
+```
+
+```
+slicing:
+  slices:
+    <your-slice-name>:
+      match:
+        type: profile
+        value: 
+          resource: http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient
+```
